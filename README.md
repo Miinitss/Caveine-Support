@@ -1,84 +1,79 @@
-# Caveine Support
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Assets/banner-dark.svg" />
+    <img src="./Assets/banner.svg" alt="Caveine Support Banner" width="100%" />
+  </picture>
+</p>
 
-![Profil Caveine Support](./Assets/Profil%20Caveine%20Support.png)
+<p align="center">
+  <strong>Caveine Support</strong> adalah asisten operasional harian yang menyatukan layanan bantuan warga, aliansi kemitraan, giveaway, dan tata kelola staf di <strong>Empire of Caveine</strong>.<br/>
+  <em>Warm service, tidy tickets, gentle coordination every day.</em> 🫧<br/>
+  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Private Showcase</sub>
+</p>
 
-> **Asisten Operasional Komunitas, Kemitraan, & Tata Kelola Staf** · `v4.4.0`
-
-**Caveine Support** adalah penggerak operasional harian di **Empire of Caveine**. Bot ini menyatukan layanan bantuan warga, pengelolaan aliansi partner, penyelenggaraan giveaway, dan tata kelola internal staf dalam satu antarmuka yang rapi dan responsif.
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Assets/divider-dark.svg" />
+    <img src="./Assets/divider.svg" alt="" width="100%" />
+  </picture>
+</p>
 
 ## ✨ Kapabilitas Utama
 
-### 🎫 Layanan Bantuan & Diskusi Terarah
-- **Ticket System** — Penanganan tiket bantuan terpusat dengan fitur klaim, pengalihan antar petugas, penutupan terarsip, dan evaluasi performa tim.
-- **Auto-Thread System** — Pembentukan thread diskusi otomatis yang dapat diklaim dan dipantau agar setiap pertanyaan warga tertangani tepat waktu.
+- **Layanan Tiket & Diskusi Terarah** — Penanganan tiket dengan penamaan rapi 4 digit (`BUG`, `RPT`, `APL`, `PRT`, `GVA`, `LDS`), klaim, pengalihan petugas, penutupan terarsip, serta pembentukan *auto-thread* otomatis.
+- **Kemitraan & Rotasi Otomatis** — Panel dan direktori mitra, pengecekan berkala kesehatan tautan undangan, serta pelimpahan tanggung jawab otomatis saat perwakilan cuti atau mengundurkan diri.
+- **Tata Kelola Staf Terpadu** — Pengajuan cuti, penunjukan Plt, pelaporan kinerja & presensi lima divisi, catatan kode etik, dan alur pengunduran diri yang aman bagi pimpinan.
+- **Event & Otomasi Ruangan** — Penyelenggaraan giveaway lengkap beserta pesan tempel, pengingat sapaan berkala, dan penguncian ruangan terjadwal.
 
-### 🤝 Kemitraan & Rotasi Otomatis
-- **Panel & Direktori Mitra** — Pengajuan, pembaruan, dan daftar mitra yang tersusun rapi lengkap dengan notifikasi resmi ke perwakilan server.
-- **Pemantauan Tautan Berkala** — Pengecekan otomatis kesehatan tautan undangan mitra disertai pengingat langsung ke perwakilan terkait.
-- **Pelimpahan Tugas Otomatis** — Penyeimbangan dan pengalihan sementara atau permanen tanggung jawab server mitra saat diplomat cuti atau mengundurkan diri.
+## 🫧 Perintah Utama
 
-### 📋 Tata Kelola Staf Terpadu
-- **Cuti & Pelaksana Tugas (Plt)** — Pengajuan dan peninjauan cuti resmi, pemantauan kuota tahunan, serta penunjukan Plt dengan masa berlaku otomatis.
-- **Laporan Kinerja & Presensi** — Pelaporan berkala lima divisi secara mandiri maupun tim, dilengkapi arsip bukti privat, pengingat tenggat otomatis, rekap kepatuhan visual, dan ekspor laporan.
-- **Kode Etik & Pengunduran Diri** — Pencatatan teguran berjenjang dan pengajuan pengunduran diri dengan alur peninjauan yang aman bagi pimpinan.
-
-### 🎁 Event & Manajemen Ruangan
-- **Giveaway Lengkap** — Penyelenggaraan giveaway komunitas dengan dukungan akhiri lebih awal, pembatalan, dan ringkasan hasil otomatis.
-- **Otomasi Saluran** — Pengaturan pesan sapaan berkala dan penguncian ruangan terjadwal.
-
----
-
-## ⚡ Daftar Slash Command
-
-| Grup Command | Perintah |
+| Grup | Perintah |
 | :--- | :--- |
-| **`/cuti`** | `ajukan`, `selesai`, `status`, `daftar`, `catat` |
-| **`/laporan`** | `kirim`, `status`, `rekap`, `export_csv`, `reset_uji` |
-| **`/resign`** | `ajukan`, `status` |
-| **`/etik`** | `tindak`, `riwayat`, `cabut_skors` |
-| **`/plt`** | `tunjuk`, `tinjau`, `daftar` |
-| **`/staff_config`** | `channel`, `peran`, `kebijakan`, `tester_laporan`, `alias`, `lihat` |
-| **`/partner`** | `list`, `alllist`, `systemannoucment`, `add`, `update`, `transfer`, `remove`, `forceadd`, `forceupdate`, `forcetransfer`, `forceremove` |
-| **`/giveaway`** | `member`, `end`, `cancel`, `reroll`, `buat standar`, `buat role` |
 | **`/ticket`** | `claim`, `transfer`, `forcetransfer`, `close`, `ban`, `unban` |
 | **`/thread`** | `claim`, `transfer`, `forcetransfer`, `close`, `ban`, `unban` |
-| **`/panel`** | `ticket`, `room`, `partnership`, `hapus` |
-| **`/support`** | `analysis` |
-| **Umum** | `/changelog` |
-
----
+| **`/partner`** | `list`, `alllist`, `systemannoucment`, `add`, `update`, `transfer`, `remove`, `forceadd`, `forceupdate`, `forcetransfer`, `forceremove` |
+| **`/cuti`** | `ajukan`, `selesai`, `status`, `daftar`, `catat` |
+| **`/laporan`** | `kirim`, `status`, `rekap`, `export_csv`, `reset_uji` |
+| **`/resign` · `/etik` · `/plt`** | Pengajuan pengunduran diri, riwayat kode etik, dan penugasan pelaksana tugas |
+| **`/giveaway`** | `member`, `end`, `cancel`, `reroll`, `buat standar`, `buat role` |
+| **`/panel` · `/support`** | `ticket`, `ticket_button`, `room`, `partnership`, `update`, `hapus`, `analysis`, `/staff_config` |
+| **Umum** | `/changelog`, `/ui_config` |
 
 ## 🔗 Sinergi Ekosistem
 
 | Bot Terhubung | Peran Kolaborasi |
 | :--- | :--- |
-| **Caveine Genesis** | Sinkronisasi peran mitra Duta Besar, cuti, penugasan Plt, dan data pengurus aktif |
-| **Caveine Zephyr** | Pemicu pengiriman pesan promosi otomatis pada saluran dengan aktivitas tinggi |
-| **CaveineAI** | Integrasi informasi kemitraan dan catatan pembaruan layanan |
+| **Caveine Genesis** | Sinkronisasi peran mitra *Duta Besar*, cuti, penugasan Plt, dan data pengurus aktif |
+| **Caveine Arbiter** | Sinkronisasi tiket pengaduan (`RPT`) dan banding (`APL`) selama penanganan aktif |
+| **Caveine Zephyr** | Pemicu promosi komunitas pada saluran beraktivitas tinggi |
+| **CaveineAI** | Referensi data kemitraan aktif dan riwayat pembaruan layanan |
 
----
-
-## 🖼️ Galeri Antarmuka
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Assets/divider-dark.svg" />
+    <img src="./Assets/divider.svg" alt="" width="100%" />
+  </picture>
+</p>
 
 <details>
-<summary>Lihat galeri tangkapan layar fitur</summary>
+<summary>🖼️ <strong>Galeri Antarmuka</strong> — <em>klik untuk membuka</em></summary>
+<br/>
 
-### 🎫 Layanan Tiket & Auto-Thread
-![Ticket system](./Assets/Ticket%20system.png)
-![AutoThread system](./Assets/AutoThread%20system.png)
-![Autothread interface](./Assets/Autothread%20interface%20%28isi%20di%20dalam%20threadnya%29..png)
-
-### 🤝 Sistem Kemitraan
-![Partnership system](./Assets/Partnership%20system.png)
-![Partner list interface](./Assets/Partner%20list%20interface.png)
-
-### 📊 Analitik Layanan
-![Support analysis](./Assets/Support%20analysis.png)
+<p align="center">
+  <img src="./Assets/Ticket%20system.png" alt="Ticket System" width="48%" />
+  <img src="./Assets/AutoThread%20system.png" alt="AutoThread System" width="48%" />
+</p>
+<p align="center">
+  <img src="./Assets/Autothread%20interface%20%28isi%20di%20dalam%20threadnya%29..png" alt="AutoThread Interface" width="48%" />
+  <img src="./Assets/Support%20analysis.png" alt="Support Analysis" width="48%" />
+</p>
+<p align="center">
+  <img src="./Assets/Partnership%20system.png" alt="Partnership System" width="48%" />
+  <img src="./Assets/Partner%20list%20interface.png" alt="Partner List Interface" width="48%" />
+</p>
 
 </details>
 
----
-
-*Empire of Caveine · Developed by **Minits** · Private Showcase Repository*
+<p align="center">
+  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Private Showcase by <strong>Minits</strong></sub>
+</p>
