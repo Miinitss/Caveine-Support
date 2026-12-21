@@ -20,10 +20,10 @@
 
 ## ✨ Kapabilitas Utama
 
-- **Layanan Tiket & Diskusi Terarah** — Penanganan tiket dengan penamaan rapi 4 digit (`BUG`, `RPT`, `APL`, `PRT`, `GVA`, `LDS`), klaim, pengalihan petugas, penutupan terarsip, serta pembentukan *auto-thread* otomatis.
-- **Kemitraan & Rotasi Otomatis** — Panel dan direktori mitra, pengecekan berkala kesehatan tautan undangan, serta pelimpahan tanggung jawab otomatis saat perwakilan cuti atau mengundurkan diri.
-- **Tata Kelola Staf Terpadu** — Pengajuan cuti, penunjukan Plt, pelaporan kinerja & presensi lima divisi, catatan kode etik, dan alur pengunduran diri yang aman bagi pimpinan.
-- **Event & Otomasi Ruangan** — Penyelenggaraan giveaway lengkap beserta pesan tempel, pengingat sapaan berkala, dan penguncian ruangan terjadwal.
+- **Layanan Tiket & Diskusi Terarah** - Penanganan tiket dengan penamaan rapi 4 digit (`BUG`, `RPT`, `APL`, `PRT`, `GVA`, `LDS`), klaim, pengalihan petugas, penutupan terarsip, serta pembentukan *auto-thread* otomatis.
+- **Kemitraan & Rotasi Otomatis** - Panel dan direktori mitra, pengecekan berkala kesehatan tautan undangan, serta pelimpahan tanggung jawab otomatis saat perwakilan cuti atau mengundurkan diri.
+- **Tata Kelola Staf Terpadu** - Pengajuan cuti, penunjukan Plt, pelaporan kinerja & presensi lima divisi, catatan kode etik, dan alur pengunduran diri yang aman bagi pimpinan.
+- **Event & Otomasi Ruangan** - Penyelenggaraan giveaway lengkap beserta pesan tempel, pengingat sapaan berkala, dan penguncian ruangan terjadwal.
 
 ## 🫧 Perintah Utama
 
@@ -56,7 +56,7 @@
 </p>
 
 <details>
-<summary>🖼️ <strong>Galeri Antarmuka</strong> — <em>klik untuk membuka</em></summary>
+<summary>🖼️ <strong>Galeri Antarmuka</strong> - <em>klik untuk membuka</em></summary>
 <br/>
 
 <p align="center">
