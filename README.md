@@ -8,7 +8,7 @@
 <p align="center">
   <strong>Caveine Support</strong> adalah asisten operasional harian yang menyatukan layanan bantuan warga, aliansi kemitraan, giveaway, dan tata kelola staf di <strong>Empire of Caveine</strong>.<br/>
   <em>Warm service, tidy tickets, gentle coordination every day.</em> 🫧<br/>
-  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Private Showcase</sub>
+  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Closed-Source Showcase</sub>
 </p>
 
 <p align="center">
@@ -75,5 +75,5 @@
 </details>
 
 <p align="center">
-  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Private Showcase by <strong>Minits</strong></sub>
+  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Closed-Source Showcase by <strong>Minits</strong></sub>
 </p>
