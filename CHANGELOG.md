@@ -8,6 +8,19 @@
 
 
 
+
+## Seri 4.9
+> Pembaruan seri 4.9.
+
+### 4.9.0 · 26 Des 2026
+Pengaktifan ulang pesan terjadwal terpusat, sinkronisasi panel web, dan perketatan izin.
+
+**✨ Fitur Baru (1)**
+- Mengaktifkan kembali pengingat pesan terjadwal dan menyelaraskan status pesan sticky dengan pengaturan portal web.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Menyempurnakan pemeriksaan izin pada `/ui_config` serta konfirmasi penghapusan paksa mitra.
+- Memperbaiki alur sinkronisasi perubahan dari portal web dan pembacaan status masa uji coba pada `/laporan`.
 ## Seri 4.8
 > Pembaruan seri 4.8.
 
