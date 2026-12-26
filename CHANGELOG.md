@@ -11,6 +11,13 @@
 ## Seri 4.8
 > Pembaruan seri 4.8.
 
+
+### 4.8.1 · 25 Des 2026
+Pembaruan v4.8.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Pemakaian memori pada pelacakan utas diskusi otomatis kini lebih ringan dan terawat agar layanan tiket tetap responsif sepanjang hari
+- Pengamanan akses data internal serta proses penutupan dan pembaruan status bot diperkuat agar lebih tahan terhadap gangguan sambungan
 ### 4.8.0 · 20 Des 2026
 Pembaruan v4.8.0 untuk peningkatan fitur dan stabilitas.
 
