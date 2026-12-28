@@ -9,6 +9,39 @@
 
 
 
+
+
+
+## Seri 5.2
+> Pembaruan seri 5.2.
+
+
+### 5.2.1 · 28 Des 2026
+Menjaga alur laporan dan pengajuan staf tetap selaras antara situs web dan Discord.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyesuaikan jadwal laporan presensi dan penyimpanan pengajuan staf dari web agar seragam dengan alur di Discord.
+### 5.2.0 · 27 Des 2026
+Pembaruan v5.2.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menambahkan pembaruan berkala informasi server mitra (ikon, jumlah anggota, anggota aktif, dan nama perwakilan) agar direktori mitra di web tampil instan dan stabil.
+## Seri 5.1
+> Pembaruan seri 5.1.
+
+### 5.1.0 · 26 Des 2026
+Pembaruan v5.1.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Perubahan tampilan panel tiket, kemitraan, pesan bantuan, dan kebijakan kepegawaian dari panel web sekarang langsung diterapkan ke bot secara otomatis.
+## Seri 5.0
+> Pembaruan seri 5.0.
+
+### 5.0.0 · 26 Des 2026
+Pembaruan v5.0.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyambungkan pengaturan tiket, auto-thread, mitra, sticky, pesan terjadwal, dan HR dari situs ke `Caveine Support` secara langsung.
 ## Seri 4.9
 > Pembaruan seri 4.9.
 
@@ -30,7 +63,7 @@ Pembaruan v4.8.1 untuk peningkatan fitur dan stabilitas.
 
 **🐞 Perbaikan & Peningkatan (2)**
 - Pemakaian memori pada pelacakan utas diskusi otomatis kini lebih ringan dan terawat agar layanan tiket tetap responsif sepanjang hari
-- Pengamanan akses data internal serta proses penutupan dan pembaruan status bot diperkuat agar lebih tahan terhadap gangguan sambungan
+- Perlindungan data serta proses penutupan dan pembaruan status bot diperkuat agar tetap stabil saat terjadi gangguan jaringan
 ### 4.8.0 · 20 Des 2026
 Pembaruan v4.8.0 untuk peningkatan fitur dan stabilitas.
 
@@ -179,7 +212,7 @@ Rilis perdana Caveine Support v4.0.0 dengan sistem giveaway modern, pemrosesan r
 - Memastikan tampilan versi bot pada status dan log selalu terbarui secara otomatis
 
 ## Seri 3.1
-> Pembaruan sistem tiket, autothread diskusi, filter pesan otomatis, sticky message, dan ketahanan rate limit.
+> Pembaruan sistem tiket, thread diskusi otomatis, filter pesan, pesan pengingat di bawah, serta ketahanan saat trafik ramai.
 
 ### 3.1.0 · Jul – Nov 2026
 Pembaruan sistem tiket, autothread diskusi, filter pesan otomatis, sticky message, dan peningkatan stabilitas bot.
@@ -197,6 +230,6 @@ Pembaruan sistem tiket, autothread diskusi, filter pesan otomatis, sticky messag
 - Meningkatkan responsivitas bot secara keseluruhan dan performa sistem internal
 - Meningkatkan keandalan auto-chat agar pesan aktif tetap tersinkronisasi setelah restart
 - Memperbaiki perilaku sticky message dan menyelesaikan kendala timer batal sendiri
-- Menambahkan penanganan coba-ulang otomatis saat trafik Discord tinggi dan rate limit
+- Menambahkan penanganan coba-ulang otomatis saat trafik Discord sedang tinggi atau padat
 - Memperbaiki kendala form pembuatan tiket dan pembacaan riwayat thread
 - Mengoptimalkan izin gateway dan kestabilan saat bot dijalankan
