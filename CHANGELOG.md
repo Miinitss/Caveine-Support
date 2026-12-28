@@ -12,6 +12,15 @@
 
 
 
+
+## Seri 5.3
+> Pembaruan seri 5.3.
+
+### 5.3.0 · 29 Des 2026
+Pembaruan v5.3.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Label, gaya, tautan, dan emoji pada tombol panel kini dapat diperbarui langsung dari pengaturan tampilan
 ## Seri 5.2
 > Pembaruan seri 5.2.
 
