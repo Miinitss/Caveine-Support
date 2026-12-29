@@ -18,6 +18,12 @@
 
 
 
+
+### 5.3.3 · 29 Des 2026
+Pembaruan v5.3.3 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki tampilan panel agar judul atau keterangan yang sengaja dikosongkan tidak muncul kembali otomatis saat diperbarui dari web.
 ### 5.3.2 · 29 Des 2026
 Pembaruan v5.3.2 untuk peningkatan fitur dan stabilitas.
 
