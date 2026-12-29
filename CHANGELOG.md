@@ -1,6 +1,18 @@
 # Changelog — Caveine Support
 
 
+
+## Seri 2.3
+> Pembaruan seri 2.3.
+
+### 2.3.0 · 30 Des 2026
+Pembaruan v2.3.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Pesan terjadwal kini mendukung pilihan hari aktif sehingga bisa diatur khusus hari kerja atau akhir pekan.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menonaktifkan aturan filter dan kunci channel ganda agar mengikuti pusat pengaturan di Zephyr, serta memastikan penghapusan pesan tempel dan jadwal langsung berlaku.
 ## Seri 2.2
 > Pembaruan seri 2.2.
 
