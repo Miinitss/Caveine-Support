@@ -4,6 +4,13 @@
 ## Seri 2.2
 > Pembaruan seri 2.2.
 
+
+### 2.2.1 · 29 Des 2026
+Pembaruan v2.2.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Mempercepat pembukaan formulir penutupan tiket dan memperketat perlindungan agar data laporan uji tidak terhapus tanpa saringan yang jelas
+- Memastikan pembaruan pengaturan dan permintaan kemitraan dari halaman web berjalan lebih stabil dan tidak melaporkan selesai bila belum benar-benar diterapkan
 ### 2.2.0 · 29 Des 2026
 Pembaruan v2.2.0 untuk peningkatan fitur dan stabilitas.
 
@@ -210,7 +217,7 @@ Pembaruan v1.1.0 untuk peningkatan fitur dan stabilitas.
 Rilis awal v1.0.0.
 
 **✨ Fitur Utama (7)**
-- Menambahkan sistem tiket, autothread, partner, auto-chat, auto-lock, dan auto-promotion
+- Menambahkan sistem tiket, autothread, partner, pesan otomatis terjadwal, kunci otomatis, dan promosi otomatis
 - Menambahkan filter penghapus pesan otomatis yang dapat dikonfigurasi
 - Menambahkan filter lampiran serta filter khusus undangan Discord, tautan YouTube, dan tautan luar
 - Menambahkan sistem sticky message dengan pengatur waktu pintar dan template perkenalan diri
