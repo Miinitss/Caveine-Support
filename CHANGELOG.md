@@ -16,6 +16,12 @@
 ## Seri 5.3
 > Pembaruan seri 5.3.
 
+
+### 5.3.1 · 29 Des 2026
+Pembaruan v5.3.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki tombol ACC Bersyarat pada pengajuan pengunduran diri agar form catatan dan tanggal efektif langsung terbuka.
 ### 5.3.0 · 29 Des 2026
 Pembaruan v5.3.0 untuk peningkatan fitur dan stabilitas.
 
