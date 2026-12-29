@@ -17,6 +17,12 @@
 > Pembaruan seri 5.3.
 
 
+
+### 5.3.2 · 29 Des 2026
+Pembaruan v5.3.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Perubahan tampilan panel dua embed dari editor web kini ikut memperbarui seluruh isi teks dan footer di Discord.
 ### 5.3.1 · 29 Des 2026
 Pembaruan v5.3.1 untuk peningkatan fitur dan stabilitas.
 
