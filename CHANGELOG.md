@@ -5,6 +5,12 @@
 ## Seri 2.3
 > Pembaruan seri 2.3.
 
+
+### 2.3.1 · 30 Des 2026
+Pembaruan v2.3.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyempurnakan pengelolaan Auto-Thread agar mendukung mode komentar bebas tanpa panel selain mode bantuan berpanel.
 ### 2.3.0 · 30 Des 2026
 Pembaruan v2.3.0 untuk peningkatan fitur dan stabilitas.
 
