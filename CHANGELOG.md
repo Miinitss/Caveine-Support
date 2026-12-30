@@ -2,6 +2,18 @@
 
 
 
+
+## Seri 2.4
+> Pembaruan seri 2.4.
+
+### 2.4.0 · 30 Des 2026
+Pembaruan v2.4.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Laporan kinerja yang dikirim lewat halaman web kini ikut tampil di channel meja staf dan ringkasan pimpinan lengkap dengan tautan bukti serta catatan kehadiran.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyelaraskan tanda ketepatan waktu untuk laporan yang dikirim pada masa toleransi dari web.
 ## Seri 2.3
 > Pembaruan seri 2.3.
 
