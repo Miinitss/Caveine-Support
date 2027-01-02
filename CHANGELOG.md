@@ -8,6 +8,12 @@
 ## Seri 2.6
 > Integrasi acara komunitas dan penyempurnaan pengalaman warga.
 
+
+### 2.6.1 · 2 Jan 2027
+Penutupan dan penguncian otomatis utas diskusi giveaway setelah acara selesai.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Utas diskusi giveaway kini otomatis ditutup dan dikunci begitu giveaway berakhir atau diakhiri lebih awal agar percakapan tetap rapi.
 ### 2.6.0 · 2 Jan 2027
 Penyelarasan acara terjadwal komunitas dari situs web langsung ke Discord.
 
