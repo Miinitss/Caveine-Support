@@ -3,6 +3,25 @@
 
 
 
+
+
+## Seri 2.6
+> Integrasi acara komunitas dan penyempurnaan pengalaman warga.
+
+### 2.6.0 · 2 Jan 2027
+Penyelarasan acara terjadwal komunitas dari situs web langsung ke Discord.
+
+**✨ Fitur Baru (2)**
+- Acara yang disetujui di ruang kerja Grand Herald kini otomatis muncul, diperbarui, atau dibatalkan sebagai acara terjadwal di server Discord lengkap dengan lokasi saluran dan gambar sampul.
+- Menambahkan laporan status izin yang lebih jelas apabila bot belum memiliki izin pengelolaan acara pada pengaturan server.
+## Seri 2.5
+> Pembaruan seri 2.5.
+
+### 2.5.0 · 30 Des 2026
+Pembaruan v2.5.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyelaraskan pengiriman pesan pemberitahuan otomatis kepada perwakilan mitra untuk setiap perubahan kemitraan yang dilakukan melalui web, termasuk pemberitahuan tautan undangan yang sudah tidak aktif.
 ## Seri 2.4
 > Pembaruan seri 2.4.
 
